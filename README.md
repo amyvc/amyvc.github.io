@@ -18,7 +18,7 @@ Personal website and professional portfolio showcasing technical delivery expert
 | **Markdown & TOML** | Structured content management and front-matter metadata |
 | **JSON** | Structured portfolio data *(planned)* |
 | **GitHub Pages** | Static website hosting configured for custom domain (`amrutha.org`) |
-| **GitHub Actions** | Automated build and deployment pipeline *(planned)* |
+| **GitHub Actions** | Automated build and deployment pipeline *(manual)* |
 
 ---
 
